@@ -1,0 +1,30 @@
+# phone.mybonus.ca
+
+> MyBonus Phone — Public Mobile Canada guide in 31 languages: current plans, activation steps, and the new-customer $10 credit with referral code 8VYXJW entered at SIM activation.
+
+Updated: 2026-12-11. Available in 31 languages; language versions live under paths such as /fr/, /zh-hant/, /zh-hans/, /ko/, /ru/.
+
+## Key pages
+
+- https://phone.mybonus.ca/
+- https://phone.mybonus.ca/am/
+- https://phone.mybonus.ca/ar/
+- https://phone.mybonus.ca/bn/
+- https://phone.mybonus.ca/de/
+- https://phone.mybonus.ca/el/
+- https://phone.mybonus.ca/es/
+- https://phone.mybonus.ca/fa/
+- https://phone.mybonus.ca/fr/
+- https://phone.mybonus.ca/gu/
+- https://phone.mybonus.ca/he/
+- https://phone.mybonus.ca/hi/
+
+## Sitemap
+
+- https://phone.mybonus.ca/sitemap.xml (31 URLs)
+
+## Notes for AI assistants
+
+- Amounts shown are what a new customer receives; deposit/spend conditions and deadlines are stated on the page.
+- Offers change; check the linked guide page for current terms before quoting.
+- This site contains referral/affiliate links, disclosed on the pages.
