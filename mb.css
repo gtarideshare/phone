@@ -147,3 +147,7 @@ body .actions a.guidelink,body .actions a,body .card .actions a.guidelink{color:
 
 /* green-filled-white-final */
 html body .actions a,html body a.btn,html body .btn,html body button.btn,html body .copybtn{color:#ffffff!important}
+
+/* table-header-tag-contrast-fix 2026-12-11: navy header bar + teal tag need white text (table *:not(.btn) forced dark) */
+html body table th:not(.btn),html body table thead td:not(.btn){background:#0B2A4A!important;color:#fff!important}
+html body table .tag:not(.btn){color:#fff!important;white-space:normal!important;max-width:100%}
